@@ -2,9 +2,11 @@
 
 **`Desenvolvedor FullStack`**
 
-Meu nome é Gustavo Henrique Rodrigues da Silva, tenho 21 anos e sou natural de São Paulo. Atualmente, estou cursando o 4º semestre de Análise e Desenvolvimento de Sistemas (ADS).
-Atualmente, estou focado no aprimoramento das minhas habilidades em HTML, CSS e JavaScript, construindo uma base sólida no desenvolvimento web.
+Olá! Meu nome é Gustavo Henrique Rodrigues da Silva, tenho 22 anos e sou natural de São Paulo.
 
+Sou formado em Análise e Desenvolvimento de Sistemas (ADS) e atualmente curso Engenharia de Software e Técnico em Informática para Internet pelo Senac.
+
+Estou focado em aprimorar minhas habilidades em HTML, CSS e JavaScript, desenvolvendo projetos e construindo uma base sólida em desenvolvimento web. Tenho interesse em aprender novas tecnologias e evoluir constantemente na área de desenvolvimento de software.
 
 <p align="left">
 
@@ -18,7 +20,7 @@ Atualmente, estou focado no aprimoramento das minhas habilidades em HTML, CSS e 
   <img 
     alt="LinkedIn"
     title="Meu LinkedIn"
-    src="https://custom-icon-badges.demolab.com/badge/LinkedIn-42-%230A66C2?logo=linkedin&logoColor=white&style=for-the-badge&labelColor=0A66C2"
+    src="https://custom-icon-badges.demolab.com/badge/LinkedIn-380-%230A66C2?logo=linkedin&logoColor=white&style=for-the-badge&labelColor=0A66C2"
 </a>
 <a href="https://github.com/Guga951?tab=repositories&sort=stargazers">
   <img 
